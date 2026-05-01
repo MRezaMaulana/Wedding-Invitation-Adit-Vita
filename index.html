@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Aditya & Novita</title>
+    
+    <!-- SEO & Meta Tags -->
+    <meta name="description" content="Wedding Invitation of Aditya and Novita">
+    <meta property="og:title" content="The Wedding of Aditya & Novita">
+    <meta property="og:description" content="Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Swiper JS CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio Player -->
+    <audio id="bg-music" loop>
+        <source src="audio for wedding.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-btn" class="music-btn hidden">
+        <i class="fas fa-music"></i>
+    </button>
+
+    <!-- Welcome Cover Modal -->
+    <div id="welcome-cover" class="welcome-cover">
+        <div class="cover-content">
+            <h3 class="subtitle">The Wedding Of</h3>
+            <h1 class="title">Aditya & Novita</h1>
+            
+            <div class="guest-info">
+                <p>Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+                <h2 id="guest-name">Nama Tamu</h2>
+                <p class="apology">Mohon maaf bila ada kesalahan penulisan nama/gelar</p>
+            </div>
+
+            <button id="open-invitation" class="btn-primary">
+                <i class="fas fa-envelope-open-text"></i> Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Invitation Content -->
+    <main id="main-content" class="hidden-content">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero section-parallax">
+            <div class="overlay"></div>
+            <div class="hero-content" data-aos="fade-up">
+                <h4>Pernikahan</h4>
+                <h1>Aditya & Novita</h1>
+                <p>24 Mei 2026</p>
+                <p class="scroll-prompt"><i class="fas fa-chevron-down blink"></i></p>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="quote-section">
+            <div class="container" data-aos="zoom-in">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</p>
+                <h4>(QS. Ar-Rum: 21)</h4>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section class="profile-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Mempelai</h2>
+                    <p>Atas nama Allah Sang Maha Pengasih dan Maha Penyayang, kami bermaksud mengundang Anda ke acara pernikahan kami.</p>
+                </div>
+
+                <div class="couples-wrapper">
+                    <!-- Groom -->
+                    <div class="couple-card" data-aos="fade-right">
+                        <div class="photo-frame minang-frame">
+                            <img src="profile cowo.jpeg" alt="Groom">
+                        </div>
+                        <h3>Aditya Sofyan</h3>
+                        <p class="parents">Putra pertama dari Kel. Bapak Edi Suhandi dan Ibu Popon Kurniasih</p>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> @a_sofyan21</a>
+                    </div>
+                    
+                    <div class="and-symbol" data-aos="zoom-in">&</div>
+
+                    <!-- Bride -->
+                    <div class="couple-card" data-aos="fade-left">
+                        <div class="photo-frame minang-frame">
+                            <img src="profile cewe.jpeg" alt="Bride">
+                        </div>
+                        <h3>Novita Sari</h3>
+                        <p class="parents">Putri pertama dari Kel. Bapak Hasbullah dan Ibu Neni Wati</p>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> @nvitasr9</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Details & Countdown -->
+        <section class="event-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Jadwal Acara</h2>
+                    <p>Menantikan hari paling bahagia dalam hidup kami.</p>
+                </div>
+
+                <div class="countdown" data-aos="zoom-in">
+                    <div class="cd-item"><h3 id="cd-days">00</h3><p>Hari</p></div>
+                    <div class="cd-item"><h3 id="cd-hours">00</h3><p>Jam</p></div>
+                    <div class="cd-item"><h3 id="cd-minutes">00</h3><p>Menit</p></div>
+                    <div class="cd-item"><h3 id="cd-seconds">00</h3><p>Detik</p></div>
+                </div>
+
+                <div class="event-cards">
+                    <div class="event-card" data-aos="fade-right">
+                        <div class="event-icon"><i class="fas fa-ring"></i></div>
+                        <h3>Akad Nikah</h3>
+                        <div class="event-info">
+                            <p><i class="far fa-calendar-alt"></i> Minggu, 24 Mei 2026</p>
+                            <p><i class="far fa-clock"></i> 08:00 - 10:00 WIB</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>ASRAMA YONZIPUR 11</strong><br>Jl. Kesatrian IV, Kb. Manggis, Kec. Matraman, Kota Jakarta Timur, DKI Jakarta 13150</p>
+                        </div>
+                    </div>
+                    <div class="event-card" data-aos="fade-left">
+                        <div class="event-icon"><i class="fas fa-glass-cheers"></i></div>
+                        <h3>Resepsi Pernikahan</h3>
+                        <div class="event-info">
+                            <p><i class="far fa-calendar-alt"></i> Minggu, 24 Mei 2026</p>
+                            <p><i class="far fa-clock"></i> 11:00 - 15:00</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>ASRAMA YONZIPUR 11</strong><br>Jl. Kesatrian IV, Kb. Manggis, Kec. Matraman, Kota Jakarta Timur, DKI Jakarta 13150</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="map-container" data-aos="fade-up">
+                    <h3>Lokasi Acara</h3>
+                    <div class="map-responsive">
+                        <!-- Lokasi ASRAMA YONZIPUR 11, Jakarta Timur -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m1!1d1985.7685600!2d106.861!3d-6.206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5c8d0e3e4b3%3A0x8b3e8e8e8e8e8e8e!2sASRAMA%20YONZIPUR%2011!5e0!3m2!1sen!2sid!4v1715000000000!5m2!1sen!2sid" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <a href="https://maps.app.goo.gl/VyC5aXbeo3GZh3hGA" target="_blank" class="btn-outline">Buka di Google Maps <i class="fas fa-location-arrow"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Media Gallery & Video -->
+        <section class="gallery-section bg-pattern">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Galeri Momen</h2>
+                </div>
+
+                <!-- Swiper -->
+                <div class="swiper mySwiper" data-aos="fade-up">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="top bg.jpeg" alt="Gallery 1"></div>
+                        <div class="swiper-slide"><img src="slider 2.jpeg" alt="Gallery 2"></div>
+                        <div class="swiper-slide"><img src="slider 3.jpeg" alt="Gallery 3"></div>
+                        <div class="swiper-slide"><img src="body bg.jpeg" alt="Gallery 4"></div>
+                        <div class="swiper-slide"><img src="welcome  bg.jpeg" alt="Gallery 5"></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Amplop Digital -->
+        <section class="gift-section">
+            <div class="container" data-aos="fade-up">
+                <div class="section-header">
+                    <h2 class="section-title">Amplop Digital</h2>
+                    <p>Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Dan jika Anda berkenan memberikan tanda kasih, Anda dapat mengirimkannya melalui amplop digital berikut:</p>
+                </div>
+                
+                <div class="gift-cards">
+                    <div class="gift-card" data-aos="zoom-in">
+                        <i class="fas fa-credit-card icon-bank"></i>
+                        <h3>BCA</h3>
+                        <p class="account-number" id="norek-bca">3100142324</p>
+                        <p class="account-name">a.n Aditya Sofyan</p>
+                        <button class="btn-outline btn-copy" onclick="navigator.clipboard.writeText('3100142324'); alert('Nomor rekening disalin!');"><i class="far fa-copy"></i> Salin No. Rek</button>
+                    </div>
+                    <div class="gift-card" data-aos="zoom-in">
+                        <i class="fas fa-wallet icon-bank"></i>
+                        <h3>BCA</h3>
+                        <p class="account-number" id="norek-bca">5750548115</p>
+                        <p class="account-name">a.n Novita Sari</p>
+                        <button class="btn-outline btn-copy" onclick="navigator.clipboard.writeText('5750548115'); alert('Nomor rekening disalin!');"><i class="far fa-copy"></i> Salin Nomor</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP -->
+        <section class="rsvp-section">
+            <div class="container" data-aos="fade-up">
+                <div class="rsvp-box">
+                    <h2 class="section-title">RSVP</h2>
+                    <p>Mohon konfirmasi kehadiran Anda untuk membantu kami memperkirakan jumlah tamu.</p>
+                    
+                    <form id="rsvp-form" class="form-grid">
+                        <div class="input-group">
+                            <label>Nama Lengkap</label>
+                            <input type="text" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Kehadiran</label>
+                            <select required>
+                                <option value="Hadir">Ya, Saya akan hadir</option>
+                                <option value="Tidak Hadir">Maaf, saya tidak bisa hadir</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Jumlah Pendamping</label>
+                            <select>
+                                <option value="0">0 Orang</option>
+                                <option value="1">1 Orang</option>
+                                <option value="2">2 Orang</option>
+                            </select>
+                        </div>
+                        <div class="input-group full-width">
+                            <label>Ucapan / Doa</label>
+                            <textarea rows="4" placeholder="Tulis doa atau pesan manis untuk kami" required></textarea>
+                        </div>
+                        <div class="input-group full-width">
+                            <button type="submit" class="btn-primary" style="width: 100%;">Kirim RSVP</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <h2 class="logo">Aditya & Novita</h2>
+                <p>Terima kasih atas doa dan restu yang telah diberikan.</p>
+                <p class="copyright">© 2026 Made with <i class="fas fa-heart" style="color: #c54242;"></i> by Adit&vita</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Papa Parse for CSV -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
